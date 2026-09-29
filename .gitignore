@@ -1,0 +1,35 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data, models, and generated results
+/data/
+/models/
+/mlruns/
+/state/
+/outputs/
+/reports/
+/daily_reports/
+/.artifact_tmp/
+*.log
+
+# Separately cloned upstream repository
+/qlib-src/
+
+# Local editor and agent settings
+/.vscode/
+/.idea/
+/.codex/
+/.agents/
+Thumbs.db
+.DS_Store

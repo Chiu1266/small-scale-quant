@@ -13,7 +13,6 @@
 - A 股精简练习数据：`data/cn_data`
 - LightGBM + Alpha158 配置：`config/workflow_lightgbm_alpha158.yaml`
 
-这套环境不会替换电脑原有的 Python 3.13。
 
 ## 如何使用
 
